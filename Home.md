@@ -17,5 +17,5 @@ This is a project I took on to enhance my understanding of React JS. It is a sof
   Users will be able to create and delete Likes on businesses
 
 [DB Diagram](https://dbdiagram.io/d/62910770f040f104c1aeab72)
-
+[Scorecard](https://docs.google.com/spreadsheets/d/1ufo9p-QuN9B744p3FhCchIJ1g-N3zAK79jcrnhpRcx4/edit?usp=sharing)
 
