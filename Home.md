@@ -1,6 +1,7 @@
 Welcome to the Foodi wiki!
 
 This is a project I took on to enhance my understanding of React JS. It is a soft clone of Yelp. 
+[Link](https://km-foodi.herokuapp.com/)
 
 ## Features
 
